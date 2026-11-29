@@ -1,25 +1,120 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>쫘니의 자기소개</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>정환's PORTFOLIO</title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" as="style" crossorigin
+            href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
 
-  <header></header>
+        <header>
+            <div class="header-left">
+                <img src="images/profile-image.png" alt="정환의 프로필 사진" class="profile-image">
+            </div>
 
-  <nav></nav>
+            <div class="header-center"> 
+                <h1>정환's</h1>
+                <p>PORTFOLIO</p>
+            </div>
 
-  <main>
-    <section id="photo-dump"></section>
-    <section id="gallery"></section>
-    <section id="interests"></section>
-    <section id="to-webwanni"></section>
-  </main>
+            <div class="header-right">
+                <a href="https://github.com/Jhw9n" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+        </header>
 
-  <footer></footer>
+        <div class="layout">
+            <nav>
+                <ul>
+                    <li><a href="#about-me">About Me</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
 
-</body>
+            <main>
+                <section id="about-me">
+                    <h2>About Me</h2>
+                    <div class="photo-grid">
+                        <img src="images/photo1.jpg" alt="포토 덤프 사진 1" class="photo-1">
+                        <img src="images/photo2.jpg" alt="포토 덤프 사진 2" class="photo-2">
+                        <img src="images/photo3.jpg" alt="포토 덤프 사진 3" class="photo-3">
+                        <img src="images/photo4.jpg" alt="포토 덤프 사진 4" class="photo-4">
+                        <img src="images/photo5.jpg" alt="포토 덤프 사진 5" class="photo-5">
+                        <img src="images/photo6.jpg" alt="포토 덤프 사진 6" class="photo-6">
+                    </div>
+                </section>
+
+                <section id="gallery">
+                    <h2>Gallery</h2>
+                    <div class="gallery-track">
+                        <img src="images/gallery_photo1.jpeg" alt="사진첩 사진 1">
+                        <img src="images/gallery_photo2.jpeg" alt="사진첩 사진 2">
+                        <img src="images/gallery_photo3.jpeg" alt="사진첩 사진 3">
+                        <img src="images/gallery_photo4.jpeg" alt="사진첩 사진 4">
+                        <img src="images/gallery_photo5.jpeg" alt="사진첩 사진 5">
+                        <img src="images/gallery_photo6.jpeg" alt="사진첩 사진 6">
+                        <img src="images/gallery_photo7.jpeg" alt="사진첩 사진 7">
+                        <img src="images/gallery_photo8.jpeg" alt="사진첩 사진 8">
+                        <img src="images/gallery_photo9.jpeg" alt="사진첩 사진 9">
+                        <img src="images/gallery_photo10.jpeg" alt="사진첩 사진 10">
+                    </div>
+                </section>
+
+                <section id="projects">
+                    <h2>Projects</h2>
+                    <div class="card-list">
+                        <article class="card">
+                            <img src="images/project_photo1.png" alt="프로젝트 1 이미지">
+                            <h3>BIRDY</h3>
+                            <div class="card-buttons">
+                                <a href="https://notefolio.net/junghwan/442044" target="_blank" rel="noopener noreferrer" class="card-link">LINK</a>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <img src="images/project_photo2.png" alt="프로젝트 2 이미지">
+                            <h3>Z-LIT</h3>
+                            <div class="card-buttons">
+                                <a href="https://www.behance.net/gallery/210704981/Z-LIT-" target="_blank" rel="noopener noreferrer" class="card-link">LINK</a>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <img src="images/project_photo3.png" alt="프로젝트 3 이미지">
+                            <h3>Plantory</h3>
+                            <div class="card-buttons">
+                                <a href="https://github.com/UMC-Plantory/iOS" target="_blank" rel="noopener noreferrer" class="card-link">LINK</a>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <img src="images/project_photo4.png" alt="프로젝트 4 이미지">
+                            <h3>POTI</h3>
+                            <div class="card-buttons">
+                                <a href="https://github.com/team-poti/POTI-iOS" target="_blank" rel="noopener noreferrer" class="card-link">LINK</a>
+                            </div>
+                        </article>
+                        <article class="card">
+                            <img src="images/project_photo5.png" alt="프로젝트 5 이미지">
+                            <h3>오늘식</h3>
+                            <div class="card-buttons">
+                                <a href="https://github.com/Jhw9n/ONLSIK" target="_blank" rel="noopener noreferrer" class="card-link">LINK</a>
+                            </div>
+                        </article>
+                    </div>
+                </section>
+
+                <section id="contact">
+                    <h2>Contact</h2>
+                    <p class="contact-mail"> :  hwane2000@gmail.com </p>
+                </section>
+            </main>
+        </div>
+
+        <footer>
+            <p>© 2026 쫘니. All rights reserved.</p>
+        </footer>
+    </body>
 </html>
