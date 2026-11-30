@@ -79,6 +79,8 @@ nav {
   align-self: flex-start; /* 세로로 늘어나지 않게 (없으면 sticky가 안 먹음) */
   width: 160px;
   flex-shrink: 0;         /* 폭이 줄어들지 않게 */
+  border-radius: 12px;
+  overflow: hidden;
 }
 
 nav ul {
